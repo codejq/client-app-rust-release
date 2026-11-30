@@ -1,0 +1,4 @@
+# Installers are attached to GitHub Releases, not committed.
+*.exe
+v*/
+!latest.json
